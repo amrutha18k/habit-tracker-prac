@@ -1,0 +1,32 @@
+
+
+.cnt{
+  display: flex;
+}
+
+.charecter-div{
+  width: 300px;
+  min-height: 180px;
+
+  background-color: rgb(196, 141, 248);
+  padding: 20px;
+  border-radius: 15px;
+  color: rgb(34, 16, 51);
+}
+
+.del-btn {
+  margin-top:9px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #612897;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.del-btn:hover {
+  background: #9333ea;
+  transform: translateY(-2px);
+}
